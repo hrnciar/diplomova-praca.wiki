@@ -1,5 +1,5 @@
 # CKAN sudo
-azmqURxAg3
+DIJ356kpdr
 
 # Databáza
 Pre pripojenie do datbázy:
