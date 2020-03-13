@@ -1,3 +1,6 @@
+#CKAN sudo
+azmqURxAg3
+
 # Databáza
 Pre pripojenie do datbázy:
 1. `su - ckan`
